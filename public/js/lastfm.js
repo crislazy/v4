@@ -25,3 +25,4 @@ async function updateLastFM() {
 }
 
 updateLastFM();
+setInterval(updateLastFM, 30000)

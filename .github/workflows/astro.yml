@@ -1,3 +1,4 @@
+
 name: Deploy Astro site to Pages
 
 on:
@@ -36,6 +37,9 @@ jobs:
 
       - name: Build Astro
         run: npx astro build --site "${{ steps.pages.outputs.origin }}" --base "${{ steps.pages.outputs.base_path }}"
+        env:
+          PUBLIC_UMAMI_URL: ${{ vars.PUBLIC_UMAMI_URL }}
+          PUBLIC_UMAMI_ID: ${{ vars.PUBLIC_UMAMI_ID }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

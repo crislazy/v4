@@ -29,10 +29,11 @@ const { title, description, pubDate, updatedDate } = Astro.props;
 
     {updatedDate && (
       <p class="meta">
-        Updated <FormattedDate date={updatedDate} />
+        *Updated <FormattedDate date={updatedDate} />
       </p>
     )}
 
+    <br>
     <slot />
   </article>
 </MainLayout>

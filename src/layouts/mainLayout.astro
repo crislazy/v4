@@ -65,12 +65,12 @@ Thanks for checking out the code :3
             <a href="/rss.xml">rss feed</a>
     	</footer>
 	</main>
-<!-- Umami Script-->
-    {import.meta.env.PROD && (
+    <!-- Umami Script-->
+    {import.meta.env.PROD && import.meta.env.PUBLIC_UMAMI_URL && import.meta.env.PUBLIC_UMAMI_ID && (
         <script
             defer
-            src="https://umm.crislzy.xyz/script.js"
-            data-website-id="bc19e607-74b6-4fcd-83cb-c60c75d8c329"
+            src={import.meta.env.PUBLIC_UMAMI_URL}
+            data-website-id={import.meta.env.PUBLIC_UMAMI_ID}
         ></script>
     )}
 	</body>
