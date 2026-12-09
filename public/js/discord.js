@@ -19,8 +19,10 @@ async function discordstatus() {
       const status = result.data.discord_status;
       if (status == "online") {
         statusElement.textContent = "ONLINE"
+        statusElement.style.color="var(--green)"
       } else if (status == "offline") {
         statusElement.textContent = "OFFLINE"
+        statusElement.style.color="var(--red)"
       }
   } catch {
       statusElement.textContent = "status unavailable";
